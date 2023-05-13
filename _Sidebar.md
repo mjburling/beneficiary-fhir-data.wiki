@@ -1,13 +1,16 @@
 * [Home](https://github.com/CMSgov/beneficiary-fhir-data/wiki)
 * For Users
-<details><summary>Synthetic and Synthea Data</summary>
-        
-        * [[Synthetic Data FAQ]]
-        * [[Synthetic Data Guide]]
+  * [[API Changelog]]
+  * [[Migrating to V2 FAQ]]
+  * Synthetic and Synthea Data
+    * [[Synthetic Data FAQ]]
+    * [[Synthetic Data Guide]]
+* <details><summary> For Contributors and Maintainers</summary>
+
+  * Change Management
+  * Developer Onboarding
+  * Ephemeral Environments
+  * Runbooks
 
 </details>
 
-* For Contributors and Maintainers
-    * Developer Onboarding
-    * Change Management
-    * Ephemeral Environments
